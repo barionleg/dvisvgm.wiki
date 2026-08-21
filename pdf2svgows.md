@@ -1,5 +1,5 @@
 [Welcome to the pdf2svgows wiki!
-](https://github.com/barionleg/pdf2svgows/wiki/Hom)
+](https://github.com/barionleg/pdf2svgows/wiki/Home)
 
 online tool if something: https://tools.pdf24.org/en/pdf-to-svg
 
